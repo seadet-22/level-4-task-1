@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n;
+    cin >> n;
+
+    int cem = 0;
+    for (int i = 2; i <= n; i += 2) {
+        cem += i * i;
+    }
+
+    cout << cem << endl;
+    return 0;
+}
